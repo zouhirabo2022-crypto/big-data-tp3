@@ -1,7 +1,6 @@
 ﻿# Réalisé par : Khalid AIT M'HAMED
 
-**Encadré par :** Abdelmajid BOUSSELHAM
-
+**Encadré par :** zouhair abouhafs
 **Université :** ENSET Mohammedia
 
 **Module :** Big Data
